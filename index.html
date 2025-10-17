@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        div{ border: 1px solid black;
+            border-radius: 10px;
+            padding-inline: 10px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background-color: rgba(144, 238, 144, 0.336);
+            display: inline-block   ;
+            margin: 0 auto;
+        
+        
+        
+        
+        }
+        body{text-align: center;
+            font-size:large;
+            font-family: Helvetica;    
+        }
+        
+    </style>
+</head>
+<body>
+    <div>
+        <form action="">
+            <label for="jeden">Imie</label>
+            <input type="text" name="jeden" id="1" maxlength="25">
+        <br><br>
+            <label for="dwa">Nazwisko</label>
+            <input type="text" name="dwa" id="2" size="20">
+        <br><br>
+            <label for="3">Miejsce zamieszkania</label>
+            <select name="4" id="4" >
+                <option value="4">Zwierzyniec</option>
+                <option value="4">Inne</option>
+            </select>
+        <br><br>
+            <label for="Kraj">Kraj pochodzenia</label>
+            <input type="text" name="kraj" id="kraj" value="Polska">
+        <br><br>
+            <label for="email">Email</label>
+            <input type="email" required>
+        <br><br>
+            <label for="wiek">Wiek</label>
+            <input type="number" name="wiek" id="wiek" max="100" min="18" step="1">
+        <br><br>
+        
+            <td><label for="kom">Komentarz</label></td>
+            <td><textarea name="kom" id="kom" minlength="0" maxlength="500"></textarea></td>
+        
+        <br><br>
+            <label for="tel">Nr Telefonu</label>
+            <input type="tel" id="tel" name="tel" pattern="[0-9]">
+        <br><br>
+            <input type="checkbox" name="Man" id="Man">Man
+            <input type="checkbox" name="woman" id="woman" disabled>Woman
+        <br><br>
+            <input type="submit">
+            <input type="reset">
+        </form>
+    </div>
+</body>
+</html>
